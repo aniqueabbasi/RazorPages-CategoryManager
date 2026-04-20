@@ -1,0 +1,51 @@
+﻿@page
+@model WebApplication1.Pages.Categories.DeleteModel
+ 
+<form method="post" asp-action="Delete">
+
+    <input type="hidden" asp-for="Category.Id" />
+
+    <div class="border p-4 mt-4">
+
+        <div class="row pb-2">
+            <h2 class="text-uppercase">Delete Category</h2>
+            <hr />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Category.Name"></label>
+            <input asp-for="Category.Name" class="form-control" readonly />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Category.Age"></label>
+            <input asp-for="Category.Age" class="form-control" readonly />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Category.Email"></label>
+            <input asp-for="Category.Email" class="form-control" readonly />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Category.DisplayOrder"></label>
+            <input asp-for="Category.DisplayOrder" class="form-control" readonly />
+        </div>
+
+        <div class="row">
+            <div class="col-6">
+                <button type="submit" class="btn btn-danger w-100">
+                    Delete
+                </button>
+            </div>
+
+            <div class="col-6">
+                <a asp-page="/Categories/Index" class="btn btn-secondary w-100">
+                    Back to List
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</form>
